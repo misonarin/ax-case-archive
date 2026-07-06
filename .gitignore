@@ -29,6 +29,9 @@ Thumbs.db
 .vscode/
 .idea/
 
+# office temp lock files
+~$*.xlsx
+
 # local agent/tooling state
 .agents/
 .claude/
