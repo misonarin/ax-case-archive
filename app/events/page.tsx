@@ -1,4 +1,19 @@
-const upcomingEvents = [
+type EventItem = {
+  id: string;
+  month: string;
+  day: string;
+  title: string;
+  description: string;
+  location: string;
+  time: string;
+  price: string;
+  link: string;
+  thumbnail: string;
+};
+
+const upcomingEvents: EventItem[] = [];
+
+const pastEvents: EventItem[] = [
   {
     id: "inflearn-ax-live-0709",
     month: "JUL",
@@ -9,7 +24,7 @@ const upcomingEvents = [
     location: "온라인 (인프런 라이브)",
     time: "19:00 — 종료 시까지",
     price: "무료",
-    link: "https://inf.run/n8rMn",
+    link: "https://www.inflearn.com/course/vod-a-story-of-a-non?cid=343357",
     thumbnail: "/inflearn-ax-live.png",
   },
 ];
@@ -36,50 +51,108 @@ export default function EventsPage() {
             다가오는 이벤트
           </h2>
           <div className="mt-4 space-y-5">
-            {upcomingEvents.map((event) => (
-              <a
-                key={event.id}
-                href={event.link}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group block overflow-hidden rounded-xl border border-gray-200 bg-white transition hover:border-teal hover:shadow-md"
-              >
-                {event.thumbnail && (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img
-                    src={event.thumbnail}
-                    alt={event.title}
-                    className="w-full h-auto block transition group-hover:scale-[1.01]"
-                  />
-                )}
-                <div className="p-6">
-                  <div className="flex items-center gap-2">
-                    <span className="flex items-center gap-1.5 rounded-full bg-teal-light px-2.5 py-1 text-xs font-semibold text-teal-dark">
-                      <span className="inline-block h-1.5 w-1.5 rounded-full bg-teal" />
-                      신청 가능
-                    </span>
-                    <span className="text-xs text-gray-400">
-                      {event.month} {event.day} · {event.time}
-                    </span>
-                    <span className="text-xs text-gray-400">· {event.price}</span>
+            {upcomingEvents.length === 0 ? (
+              <p className="text-sm text-gray-500">
+                예정된 이벤트가 없습니다. 새 소식은 뉴스레터로 안내해드릴게요.
+              </p>
+            ) : (
+              upcomingEvents.map((event) => (
+                <a
+                  key={event.id}
+                  href={event.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group block overflow-hidden rounded-xl border border-gray-200 bg-white transition hover:border-teal hover:shadow-md"
+                >
+                  {event.thumbnail && (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img
+                      src={event.thumbnail}
+                      alt={event.title}
+                      className="w-full h-auto block transition group-hover:scale-[1.01]"
+                    />
+                  )}
+                  <div className="p-6">
+                    <div className="flex items-center gap-2">
+                      <span className="flex items-center gap-1.5 rounded-full bg-teal-light px-2.5 py-1 text-xs font-semibold text-teal-dark">
+                        <span className="inline-block h-1.5 w-1.5 rounded-full bg-teal" />
+                        신청 가능
+                      </span>
+                      <span className="text-xs text-gray-400">
+                        {event.month} {event.day} · {event.time}
+                      </span>
+                      <span className="text-xs text-gray-400">· {event.price}</span>
+                    </div>
+                    <h3 className="mt-3 text-lg font-bold text-gray-950">
+                      {event.title}
+                    </h3>
+                    <p className="mt-2 text-sm leading-7 text-gray-600">
+                      {event.description}
+                    </p>
+                    <div className="mt-4 flex items-center justify-between">
+                      <span className="text-xs text-gray-500">{event.location}</span>
+                      <span className="text-sm font-semibold text-teal-dark underline underline-offset-4">
+                        신청하기 →
+                      </span>
+                    </div>
                   </div>
-                  <h3 className="mt-3 text-lg font-bold text-gray-950">
-                    {event.title}
-                  </h3>
-                  <p className="mt-2 text-sm leading-7 text-gray-600">
-                    {event.description}
-                  </p>
-                  <div className="mt-4 flex items-center justify-between">
-                    <span className="text-xs text-gray-500">{event.location}</span>
-                    <span className="text-sm font-semibold text-teal-dark underline underline-offset-4">
-                      신청하기 →
-                    </span>
-                  </div>
-                </div>
-              </a>
-            ))}
+                </a>
+              ))
+            )}
           </div>
         </div>
+
+        {pastEvents.length > 0 && (
+          <div>
+            <h2 className="text-base font-semibold text-gray-950">
+              지난 이벤트
+            </h2>
+            <div className="mt-4 space-y-5">
+              {pastEvents.map((event) => (
+                <a
+                  key={event.id}
+                  href={event.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group block overflow-hidden rounded-xl border border-gray-200 bg-white transition hover:border-teal hover:shadow-md"
+                >
+                  {event.thumbnail && (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img
+                      src={event.thumbnail}
+                      alt={event.title}
+                      className="w-full h-auto block transition group-hover:scale-[1.01]"
+                    />
+                  )}
+                  <div className="p-6">
+                    <div className="flex items-center gap-2">
+                      <span className="flex items-center gap-1.5 rounded-full bg-teal-light px-2.5 py-1 text-xs font-semibold text-teal-dark">
+                        <span className="inline-block h-1.5 w-1.5 rounded-full bg-teal" />
+                        다시보기 (VOD)
+                      </span>
+                      <span className="text-xs text-gray-400">
+                        {event.month} {event.day} 라이브 진행
+                      </span>
+                      <span className="text-xs text-gray-400">· {event.price}</span>
+                    </div>
+                    <h3 className="mt-3 text-lg font-bold text-gray-950">
+                      {event.title}
+                    </h3>
+                    <p className="mt-2 text-sm leading-7 text-gray-600">
+                      {event.description}
+                    </p>
+                    <div className="mt-4 flex items-center justify-between">
+                      <span className="text-xs text-gray-500">{event.location}</span>
+                      <span className="text-sm font-semibold text-teal-dark underline underline-offset-4">
+                        VOD로 보기 →
+                      </span>
+                    </div>
+                  </div>
+                </a>
+              ))}
+            </div>
+          </div>
+        )}
 
         <section className="rounded-lg border border-teal/20 bg-white p-6">
           <p className="text-sm font-semibold text-teal-dark">
