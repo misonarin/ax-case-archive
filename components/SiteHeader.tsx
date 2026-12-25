@@ -5,8 +5,7 @@ import { usePathname } from "next/navigation";
 
 const navItems = [
   { href: "/about", label: "소개" },
-  { href: "/ax-cases", label: "AX사례집" },
-  { href: "/events", label: "이벤트" },
+  { href: "/challenge", label: "바이브코딩 챌린지" },
 ];
 
 export default function SiteHeader() {
@@ -15,8 +14,8 @@ export default function SiteHeader() {
   return (
     <header className="sticky top-0 z-30 border-b border-gray-200 bg-white/90 backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-6 py-4">
-        <Link href="/" className="shrink-0 text-sm font-semibold tracking-wide text-gray-950">
-          이현의 <span className="text-teal">AX</span> 아카이브
+        <Link href="/" className="shrink-0 text-sm font-semibold tracking-wide text-ink">
+          이현<span className="hidden sm:inline"> <span className="text-brand">|</span> 바이브코딩하는 기획자</span>
         </Link>
 
         <nav className="flex items-center gap-1 rounded-lg border border-gray-200 bg-gray-50 p-1">
@@ -29,10 +28,10 @@ export default function SiteHeader() {
                 key={item.href}
                 href={item.href}
                 className={[
-                  "rounded-md px-3 py-2 text-xs font-semibold transition sm:text-sm",
+                  "whitespace-nowrap rounded-md px-3 py-2 text-xs font-semibold transition sm:text-sm",
                   active
-                    ? "bg-white text-teal-dark shadow-sm"
-                    : "text-gray-600 hover:bg-white hover:text-gray-950",
+                    ? "bg-white text-brand-dark shadow-sm"
+                    : "text-gray-600 hover:bg-white hover:text-ink",
                 ].join(" ")}
               >
                 {item.label}
@@ -43,7 +42,7 @@ export default function SiteHeader() {
             href="https://maily.so/yihyunai"
             target="_blank"
             rel="noopener noreferrer"
-            className="rounded-md px-3 py-2 text-xs font-semibold text-gray-600 transition hover:bg-white hover:text-gray-950 sm:text-sm"
+            className="whitespace-nowrap rounded-md px-3 py-2 text-xs font-semibold text-gray-600 transition hover:bg-white hover:text-ink sm:text-sm"
           >
             뉴스레터
           </a>

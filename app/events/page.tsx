@@ -34,8 +34,8 @@ export default function EventsPage() {
     <main className="bg-gray-50">
       <section className="border-b border-gray-200 bg-white">
         <div className="mx-auto max-w-6xl px-6 py-16">
-          <p className="text-sm font-semibold text-teal-dark">Events</p>
-          <h1 className="mt-3 text-4xl font-bold tracking-tight text-gray-950">
+          <p className="text-sm font-semibold text-brand-dark">Events</p>
+          <h1 className="mt-3 text-4xl font-bold tracking-tight text-ink">
             이벤트
           </h1>
           <p className="mt-5 max-w-3xl text-base leading-8 text-gray-600">
@@ -47,7 +47,7 @@ export default function EventsPage() {
 
       <section className="mx-auto max-w-6xl space-y-12 px-6 py-12">
         <div>
-          <h2 className="text-base font-semibold text-gray-950">
+          <h2 className="text-base font-semibold text-ink">
             다가오는 이벤트
           </h2>
           <div className="mt-4 space-y-5">
@@ -62,7 +62,7 @@ export default function EventsPage() {
                   href={event.link}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group block overflow-hidden rounded-xl border border-gray-200 bg-white transition hover:border-teal hover:shadow-md"
+                  className="group block overflow-hidden rounded-xl border border-gray-200 bg-white transition hover:border-brand hover:shadow-md"
                 >
                   {event.thumbnail && (
                     // eslint-disable-next-line @next/next/no-img-element
@@ -74,8 +74,8 @@ export default function EventsPage() {
                   )}
                   <div className="p-6">
                     <div className="flex items-center gap-2">
-                      <span className="flex items-center gap-1.5 rounded-full bg-teal-light px-2.5 py-1 text-xs font-semibold text-teal-dark">
-                        <span className="inline-block h-1.5 w-1.5 rounded-full bg-teal" />
+                      <span className="flex items-center gap-1.5 rounded-full bg-brand-light px-2.5 py-1 text-xs font-semibold text-brand-dark">
+                        <span className="inline-block h-1.5 w-1.5 rounded-full bg-brand" />
                         신청 가능
                       </span>
                       <span className="text-xs text-gray-400">
@@ -83,7 +83,7 @@ export default function EventsPage() {
                       </span>
                       <span className="text-xs text-gray-400">· {event.price}</span>
                     </div>
-                    <h3 className="mt-3 text-lg font-bold text-gray-950">
+                    <h3 className="mt-3 text-lg font-bold text-ink">
                       {event.title}
                     </h3>
                     <p className="mt-2 text-sm leading-7 text-gray-600">
@@ -91,7 +91,7 @@ export default function EventsPage() {
                     </p>
                     <div className="mt-4 flex items-center justify-between">
                       <span className="text-xs text-gray-500">{event.location}</span>
-                      <span className="text-sm font-semibold text-teal-dark underline underline-offset-4">
+                      <span className="text-sm font-semibold text-brand-dark underline underline-offset-4">
                         신청하기 →
                       </span>
                     </div>
@@ -104,7 +104,7 @@ export default function EventsPage() {
 
         {pastEvents.length > 0 && (
           <div>
-            <h2 className="text-base font-semibold text-gray-950">
+            <h2 className="text-base font-semibold text-ink">
               지난 이벤트
             </h2>
             <div className="mt-4 space-y-5">
@@ -114,7 +114,7 @@ export default function EventsPage() {
                   href={event.link}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group block overflow-hidden rounded-xl border border-gray-200 bg-white transition hover:border-teal hover:shadow-md"
+                  className="group block overflow-hidden rounded-xl border border-gray-200 bg-white transition hover:border-brand hover:shadow-md"
                 >
                   {event.thumbnail && (
                     // eslint-disable-next-line @next/next/no-img-element
@@ -126,8 +126,8 @@ export default function EventsPage() {
                   )}
                   <div className="p-6">
                     <div className="flex items-center gap-2">
-                      <span className="flex items-center gap-1.5 rounded-full bg-teal-light px-2.5 py-1 text-xs font-semibold text-teal-dark">
-                        <span className="inline-block h-1.5 w-1.5 rounded-full bg-teal" />
+                      <span className="flex items-center gap-1.5 rounded-full bg-brand-light px-2.5 py-1 text-xs font-semibold text-brand-dark">
+                        <span className="inline-block h-1.5 w-1.5 rounded-full bg-brand" />
                         다시보기 (VOD)
                       </span>
                       <span className="text-xs text-gray-400">
@@ -135,7 +135,7 @@ export default function EventsPage() {
                       </span>
                       <span className="text-xs text-gray-400">· {event.price}</span>
                     </div>
-                    <h3 className="mt-3 text-lg font-bold text-gray-950">
+                    <h3 className="mt-3 text-lg font-bold text-ink">
                       {event.title}
                     </h3>
                     <p className="mt-2 text-sm leading-7 text-gray-600">
@@ -143,7 +143,7 @@ export default function EventsPage() {
                     </p>
                     <div className="mt-4 flex items-center justify-between">
                       <span className="text-xs text-gray-500">{event.location}</span>
-                      <span className="text-sm font-semibold text-teal-dark underline underline-offset-4">
+                      <span className="text-sm font-semibold text-brand-dark underline underline-offset-4">
                         VOD로 보기 →
                       </span>
                     </div>
@@ -154,8 +154,8 @@ export default function EventsPage() {
           </div>
         )}
 
-        <section className="rounded-lg border border-teal/20 bg-white p-6">
-          <p className="text-sm font-semibold text-teal-dark">
+        <section className="rounded-lg border border-brand/20 bg-white p-6">
+          <p className="text-sm font-semibold text-brand-dark">
             새 이벤트 소식은 뉴스레터로 가장 먼저 보내드립니다.
           </p>
           <p className="mt-3 text-sm leading-7 text-gray-600">
@@ -166,7 +166,7 @@ export default function EventsPage() {
             href="https://maily.so/yihyunai"
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-4 inline-flex rounded-lg bg-teal px-4 py-2 text-sm font-semibold text-white transition hover:bg-teal-dark"
+            className="mt-4 inline-flex rounded-lg bg-brand px-4 py-2 text-sm font-semibold text-white transition hover:bg-brand-dark"
           >
             뉴스레터 구독하기
           </a>

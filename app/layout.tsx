@@ -4,9 +4,9 @@ import { Agentation } from "agentation";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "AX Archive",
+  title: "이현 | 바이브코딩하는 기획자",
   description:
-    "AX 사례와 비개발자를 위한 AI 업무 도구를 모으는 개인 브랜드 아카이브",
+    "AI로 원하는 걸 만들어보는 경험이 쌓일수록, 나를 더 믿어주고 응원하게 돼요. 이현의 바이브코딩 챌린지 (비전공자를 위한 4주).",
 };
 
 export default function RootLayout({
@@ -16,7 +16,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="ko">
-      <body className="min-h-screen bg-gray-50 text-gray-900 antialiased">
+      <body className="min-h-screen break-keep bg-gray-50 text-ink antialiased">
         <SiteHeader />
         {children}
         {process.env.NODE_ENV === "development" && <Agentation endpoint="http://localhost:4747" />}

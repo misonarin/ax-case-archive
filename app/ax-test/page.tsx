@@ -63,8 +63,8 @@ function ScaleQuestion({
             onClick={() => onChange(v)}
             className={`flex flex-col items-center justify-center gap-1 rounded-lg border px-1 py-2.5 text-center transition ${
               value === v
-                ? "border-teal bg-teal text-white"
-                : "border-gray-200 bg-white text-gray-600 hover:border-teal hover:bg-gray-50"
+                ? "border-brand bg-brand text-white"
+                : "border-gray-200 bg-white text-gray-600 hover:border-brand hover:bg-gray-50"
             }`}
           >
             <span className="text-sm font-bold leading-none">{v}</span>
@@ -205,10 +205,10 @@ export default function AXTestPage() {
         {step === 1 && (
           <div className="flex flex-col gap-8">
             <div className="flex flex-col gap-3">
-              <span className="text-xs font-semibold uppercase tracking-widest text-teal-dark">
+              <span className="text-xs font-semibold uppercase tracking-widest text-brand-dark">
                 AX 진단
               </span>
-              <h1 className="text-3xl font-bold text-gray-950">
+              <h1 className="text-3xl font-bold text-ink">
                 AX 업무 후보 진단 테스트
               </h1>
               <p className="text-base leading-relaxed text-gray-600">
@@ -230,7 +230,7 @@ export default function AXTestPage() {
               <div className="flex flex-col gap-3">
                 {Array.from({ length: taskCount }).map((_, i) => (
                   <div key={i} className="flex items-center gap-2">
-                    <span className="w-5 shrink-0 text-xs font-semibold text-teal-dark">
+                    <span className="w-5 shrink-0 text-xs font-semibold text-brand-dark">
                       {i + 1}
                     </span>
                     <input
@@ -238,7 +238,7 @@ export default function AXTestPage() {
                       placeholder={`업무 ${i + 1} 입력`}
                       value={tasks[i]}
                       onChange={(e) => handleTaskChange(i, e.target.value)}
-                      className="flex-1 rounded-lg border border-gray-200 px-3 py-2.5 text-sm text-gray-900 outline-none transition placeholder:text-gray-400 focus:border-teal focus:ring-1 focus:ring-teal"
+                      className="flex-1 rounded-lg border border-gray-200 px-3 py-2.5 text-sm text-gray-900 outline-none transition placeholder:text-gray-400 focus:border-brand focus:ring-1 focus:ring-brand"
                     />
                   </div>
                 ))}
@@ -246,7 +246,7 @@ export default function AXTestPage() {
               {taskCount < 3 && (
                 <button
                   onClick={() => setTaskCount((prev) => Math.min(prev + 1, 3))}
-                  className="w-fit text-sm font-semibold text-teal-dark transition hover:opacity-70"
+                  className="w-fit text-sm font-semibold text-brand-dark transition hover:opacity-70"
                 >
                   + 업무 추가
                 </button>
@@ -256,7 +256,7 @@ export default function AXTestPage() {
             <button
               onClick={handleStart}
               disabled={!hasAnyInput}
-              className="w-full rounded-lg bg-teal px-5 py-3.5 text-sm font-semibold text-white transition hover:bg-teal-dark disabled:cursor-not-allowed disabled:opacity-40"
+              className="w-full rounded-lg bg-brand px-5 py-3.5 text-sm font-semibold text-white transition hover:bg-brand-dark disabled:cursor-not-allowed disabled:opacity-40"
             >
               진단 시작하기
             </button>
@@ -276,7 +276,7 @@ export default function AXTestPage() {
               </div>
               <div className="h-1.5 w-full rounded-full bg-gray-200">
                 <div
-                  className="h-1.5 rounded-full bg-teal transition-all duration-300"
+                  className="h-1.5 rounded-full bg-brand transition-all duration-300"
                   style={{
                     width: `${((currentIdx + 1) / validTasks.length) * 100}%`,
                   }}
@@ -286,11 +286,11 @@ export default function AXTestPage() {
 
             {/* 업무 헤더 */}
             <div className="flex flex-col gap-1">
-              <span className="text-xs font-semibold uppercase tracking-widest text-teal-dark">
+              <span className="text-xs font-semibold uppercase tracking-widest text-brand-dark">
                 STEP {currentIdx + 1}
               </span>
-              <h2 className="text-2xl font-bold text-gray-950">
-                <span className="text-teal">{currentTask.name}</span> 진단 중
+              <h2 className="text-2xl font-bold text-ink">
+                <span className="text-brand">{currentTask.name}</span> 진단 중
               </h2>
             </div>
 
@@ -319,7 +319,7 @@ export default function AXTestPage() {
             {/* Section 2 */}
             <div className="flex flex-col gap-4 rounded-lg border border-gray-200 bg-white p-6">
               <div className="flex items-center gap-2">
-                <span className="rounded-full bg-teal-light px-2.5 py-1 text-xs font-semibold text-teal-dark">
+                <span className="rounded-full bg-brand-light px-2.5 py-1 text-xs font-semibold text-brand-dark">
                   Section 2
                 </span>
                 <span className="text-sm font-semibold text-gray-900">
@@ -364,7 +364,7 @@ export default function AXTestPage() {
               {currentIdx > 0 && (
                 <button
                   onClick={handlePrev}
-                  className="shrink-0 rounded-lg border border-gray-200 bg-white px-4 py-3.5 text-sm font-semibold text-gray-700 transition hover:border-teal hover:text-teal-dark"
+                  className="shrink-0 rounded-lg border border-gray-200 bg-white px-4 py-3.5 text-sm font-semibold text-gray-700 transition hover:border-brand hover:text-brand-dark"
                 >
                   <span className="sm:hidden">← 이전으로</span>
                   <span className="hidden sm:inline">← 이전 업무 수정하기</span>
@@ -373,7 +373,7 @@ export default function AXTestPage() {
               <button
                 onClick={handleNext}
                 disabled={!isAllAnswered(currentTask.idx)}
-                className="flex-1 rounded-lg bg-teal px-5 py-3.5 text-sm font-semibold text-white transition hover:bg-teal-dark disabled:cursor-not-allowed disabled:opacity-40"
+                className="flex-1 rounded-lg bg-brand px-5 py-3.5 text-sm font-semibold text-white transition hover:bg-brand-dark disabled:cursor-not-allowed disabled:opacity-40"
               >
                 {currentIdx < validTasks.length - 1
                   ? "다음 업무 진단하기"
@@ -387,10 +387,10 @@ export default function AXTestPage() {
         {step === 3 && (
           <div className="flex flex-col gap-8">
             <div className="flex flex-col gap-2">
-              <span className="text-xs font-semibold uppercase tracking-widest text-teal-dark">
+              <span className="text-xs font-semibold uppercase tracking-widest text-brand-dark">
                 진단 완료
               </span>
-              <h2 className="text-3xl font-bold text-gray-950">
+              <h2 className="text-3xl font-bold text-ink">
                 AX 업무 후보 결과
               </h2>
               <p className="text-sm text-gray-500">
@@ -404,7 +404,7 @@ export default function AXTestPage() {
                   key={i}
                   className={`flex flex-col gap-4 rounded-lg border p-6 transition ${
                     i === 0
-                      ? "border-teal bg-teal-light"
+                      ? "border-brand bg-brand-light"
                       : "border-gray-200 bg-white"
                   }`}
                 >
@@ -415,7 +415,7 @@ export default function AXTestPage() {
                         <span
                           className={`rounded-full px-2.5 py-1 text-xs font-semibold ${
                             i === 0
-                              ? "bg-teal text-white"
+                              ? "bg-brand text-white"
                               : "bg-gray-100 text-gray-600"
                           }`}
                         >
@@ -434,7 +434,7 @@ export default function AXTestPage() {
                       )}
                       <h3
                         className={`text-lg font-bold ${
-                          i === 0 ? "text-teal-dark" : "text-gray-950"
+                          i === 0 ? "text-brand-dark" : "text-ink"
                         }`}
                       >
                         {r.name}
@@ -443,14 +443,14 @@ export default function AXTestPage() {
                     <div className="shrink-0 text-right">
                       <span
                         className={`text-3xl font-bold ${
-                          i === 0 ? "text-teal-dark" : "text-gray-950"
+                          i === 0 ? "text-brand-dark" : "text-ink"
                         }`}
                       >
                         {r.total}
                       </span>
                       <span
                         className={`text-sm ${
-                          i === 0 ? "text-teal-dark" : "text-gray-500"
+                          i === 0 ? "text-brand-dark" : "text-gray-500"
                         }`}
                       >
                         점
@@ -474,14 +474,14 @@ export default function AXTestPage() {
                         key={item.label}
                         className={`flex flex-col items-center gap-1 rounded-lg py-3 ${
                           i === 0 ? "bg-white/40" : "bg-white"
-                        } ${ci === 3 ? (i === 0 ? "col-span-2 sm:col-span-1 border border-teal/30" : "col-span-2 sm:col-span-1 border border-gray-200") : ""}`}
+                        } ${ci === 3 ? (i === 0 ? "col-span-2 sm:col-span-1 border border-brand/30" : "col-span-2 sm:col-span-1 border border-gray-200") : ""}`}
                       >
                         <span className="text-xs text-gray-500">
                           {item.label}
                         </span>
                         <span
                           className={`text-xl font-bold ${
-                            i === 0 ? "text-teal-dark" : "text-gray-900"
+                            i === 0 ? "text-brand-dark" : "text-gray-900"
                           }`}
                         >
                           {item.value}
@@ -499,13 +499,13 @@ export default function AXTestPage() {
             <div className="flex flex-col gap-3">
               <button
                 onClick={handleCopy}
-                className="w-full rounded-lg border border-gray-200 bg-white px-5 py-3 text-sm font-semibold text-gray-700 transition hover:border-teal hover:text-teal-dark"
+                className="w-full rounded-lg border border-gray-200 bg-white px-5 py-3 text-sm font-semibold text-gray-700 transition hover:border-brand hover:text-brand-dark"
               >
                 {copied ? "복사 완료!" : "결과 복사하기"}
               </button>
               <button
                 onClick={handleReset}
-                className="w-full rounded-lg bg-teal px-5 py-3 text-sm font-semibold text-white transition hover:bg-teal-dark"
+                className="w-full rounded-lg bg-brand px-5 py-3 text-sm font-semibold text-white transition hover:bg-brand-dark"
               >
                 다시 진단하기
               </button>
@@ -538,7 +538,7 @@ export default function AXTestPage() {
                   href="#"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full rounded-lg bg-teal px-5 py-3.5 text-center text-sm font-semibold text-white transition hover:bg-teal-dark"
+                  className="w-full rounded-lg bg-brand px-5 py-3.5 text-center text-sm font-semibold text-white transition hover:bg-brand-dark"
                 >
                   Human AX 뉴스레터 : 무신사 × OpenAI 편 읽어보기 →
                 </a>

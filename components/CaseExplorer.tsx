@@ -70,7 +70,7 @@ export default function CaseExplorer({ items }: CaseExplorerProps) {
           placeholder="회사, 직무, 산업, 성과 지표로 검색"
           value={keyword}
           onChange={(event) => setKeyword(event.target.value)}
-          className="mb-4 w-full rounded-lg border border-gray-200 px-3 py-2.5 text-sm text-gray-900 outline-none transition placeholder:text-gray-400 focus:border-teal focus:ring-1 focus:ring-teal"
+          className="mb-4 w-full rounded-lg border border-gray-200 px-3 py-2.5 text-sm text-gray-900 outline-none transition placeholder:text-gray-400 focus:border-brand focus:ring-1 focus:ring-brand"
         />
 
         <div className="flex flex-wrap gap-3">
@@ -160,7 +160,7 @@ function FilterSelect({
       <select
         value={value}
         onChange={(event) => onChange(event.target.value)}
-        className="rounded-lg border border-gray-200 bg-white px-3 py-2 text-sm font-normal text-gray-700 outline-none transition focus:border-teal focus:ring-1 focus:ring-teal"
+        className="rounded-lg border border-gray-200 bg-white px-3 py-2 text-sm font-normal text-gray-700 outline-none transition focus:border-brand focus:ring-1 focus:ring-brand"
       >
         <option value="">전체</option>
         {options.map((option) => (

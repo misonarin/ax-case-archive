@@ -4,12 +4,6 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --teal: #4FBDAE;
-  --teal-light: #E8F7F5;
-  --teal-dark: #3AA899;
-}
-
 html {
   font-family:
     "Pretendard Variable",
@@ -22,5 +16,5 @@ html {
 }
 
 body {
-  @apply bg-gray-50 text-gray-900 antialiased;
+  @apply bg-gray-50 text-ink antialiased;
 }

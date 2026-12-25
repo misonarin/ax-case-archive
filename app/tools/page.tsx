@@ -41,8 +41,8 @@ export default function ToolsPage() {
     <main className="bg-gray-50">
       <section className="border-b border-gray-200 bg-white">
         <div className="mx-auto max-w-6xl px-6 py-16">
-          <p className="text-sm font-semibold text-teal-dark">Tools</p>
-          <h1 className="mt-3 text-4xl font-bold tracking-tight text-gray-950">
+          <p className="text-sm font-semibold text-brand-dark">Tools</p>
+          <h1 className="mt-3 text-4xl font-bold tracking-tight text-ink">
             도구모음
           </h1>
           <p className="mt-5 max-w-3xl text-base leading-8 text-gray-600">
@@ -74,10 +74,10 @@ export default function ToolsPage() {
               key={tool.title}
               className="rounded-lg border border-gray-200 bg-white p-6"
             >
-              <span className="rounded-full bg-teal-light px-2.5 py-1 text-xs font-semibold text-teal-dark">
+              <span className="rounded-full bg-brand-light px-2.5 py-1 text-xs font-semibold text-brand-dark">
                 {tool.category}
               </span>
-              <h2 className="mt-4 text-xl font-bold text-gray-950">
+              <h2 className="mt-4 text-xl font-bold text-ink">
                 {tool.title}
               </h2>
               <dl className="mt-5 space-y-4 text-sm leading-6">
@@ -95,8 +95,8 @@ export default function ToolsPage() {
           ))}
         </div>
 
-        <section className="mt-12 rounded-lg border border-teal/20 bg-white p-6">
-          <p className="text-sm font-semibold text-teal-dark">
+        <section className="mt-12 rounded-lg border border-brand/20 bg-white p-6">
+          <p className="text-sm font-semibold text-brand-dark">
             제가 직접 겪은 문제에서 출발합니다.
           </p>
           <p className="mt-3 text-sm leading-7 text-gray-600">

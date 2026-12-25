@@ -27,7 +27,7 @@ export default function CaseDetailPage({
 
         <article className="mt-8">
           <div className="mb-4 flex flex-wrap items-center gap-2">
-            <span className="rounded-full bg-teal-light px-2.5 py-1 text-xs font-medium text-teal-dark">
+            <span className="rounded-full bg-brand-light px-2.5 py-1 text-xs font-medium text-brand-dark">
               {item.industry}
             </span>
             <span className="rounded-full border border-gray-200 bg-white px-2.5 py-1 text-xs font-medium text-gray-500">
@@ -38,7 +38,7 @@ export default function CaseDetailPage({
           <p className="mb-2 text-sm font-medium text-gray-500">
             {item.company} · {item.industryDetail} · {item.department}
           </p>
-          <h1 className="text-3xl font-bold leading-tight text-gray-950">
+          <h1 className="text-3xl font-bold leading-tight text-ink">
             {item.title}
           </h1>
           <p className="mt-4 text-base leading-relaxed text-gray-600">
@@ -65,8 +65,8 @@ export default function CaseDetailPage({
           </div>
 
           {item.result && (
-            <section className="mt-8 rounded-lg border border-teal/20 bg-teal-light p-4">
-              <p className="text-xs font-semibold text-teal-dark">성과</p>
+            <section className="mt-8 rounded-lg border border-brand/20 bg-brand-light p-4">
+              <p className="text-xs font-semibold text-brand-dark">성과</p>
               <TextBlock
                 body={item.result}
                 className="mt-1 text-sm font-semibold leading-relaxed text-gray-900"
@@ -79,7 +79,7 @@ export default function CaseDetailPage({
             <DetailSection title="과업" body={item.solution} />
 
             <section>
-              <h2 className="text-base font-semibold text-gray-950">
+              <h2 className="text-base font-semibold text-ink">
                 전략 및 한일
               </h2>
               <ul className="mt-3 space-y-2">
@@ -98,7 +98,7 @@ export default function CaseDetailPage({
           </section>
 
           <section className="mt-10 border-t border-gray-200 pt-6">
-            <h2 className="text-base font-semibold text-gray-950">출처</h2>
+            <h2 className="text-base font-semibold text-ink">출처</h2>
             {item.sources.length > 0 ? (
               <div className="mt-3 space-y-3 text-sm leading-relaxed text-gray-600">
                 {item.sources.map((source) => (
@@ -108,7 +108,7 @@ export default function CaseDetailPage({
                         href={source.url}
                         target="_blank"
                         rel="noreferrer"
-                        className="font-medium text-teal-dark underline underline-offset-4"
+                        className="font-medium text-brand-dark underline underline-offset-4"
                       >
                         {source.title}
                       </a>
@@ -132,8 +132,8 @@ export default function CaseDetailPage({
             <BackToCasesButton />
           </div>
 
-          <section className="mt-12 rounded-lg border border-teal/20 bg-white p-6">
-            <p className="text-sm font-semibold text-teal-dark">
+          <section className="mt-12 rounded-lg border border-brand/20 bg-white p-6">
+            <p className="text-sm font-semibold text-brand-dark">
               새로운 AX 사례를 뉴스레터로 받아보세요.
             </p>
             <p className="mt-2 text-sm leading-relaxed text-gray-600">
@@ -144,7 +144,7 @@ export default function CaseDetailPage({
                 href="https://maily.so/yihyunai"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="rounded-lg bg-teal px-4 py-2 text-sm font-semibold text-white transition hover:bg-teal-dark"
+                className="rounded-lg bg-brand px-4 py-2 text-sm font-semibold text-white transition hover:bg-brand-dark"
               >
                 뉴스레터 구독하기
               </a>
@@ -159,7 +159,7 @@ export default function CaseDetailPage({
 function DetailSection({ title, body }: { title: string; body: string }) {
   return (
     <section>
-      <h2 className="text-base font-semibold text-gray-950">{title}</h2>
+      <h2 className="text-base font-semibold text-ink">{title}</h2>
       <TextBlock body={body} className="mt-2 text-sm leading-relaxed text-gray-600" />
     </section>
   );
@@ -209,7 +209,7 @@ function InsightSection({ body }: { body: string }) {
 
   return (
     <section>
-      <h2 className="text-base font-semibold text-gray-950">AX 인사이트</h2>
+      <h2 className="text-base font-semibold text-ink">AX 인사이트</h2>
       <div className="mt-3 space-y-2">
         {lines.map((line) => {
           const isSummary = line.startsWith("*") || line.startsWith("-");
@@ -219,7 +219,7 @@ function InsightSection({ body }: { body: string }) {
               key={line}
               className={
                 isSummary
-                  ? "rounded-lg border border-teal/20 bg-teal-light px-4 py-3 text-sm font-semibold leading-relaxed text-gray-900"
+                  ? "rounded-lg border border-brand/20 bg-brand-light px-4 py-3 text-sm font-semibold leading-relaxed text-gray-900"
                   : "rounded-lg border border-gray-200 bg-white px-4 py-3 text-sm leading-relaxed text-gray-600"
               }
             >

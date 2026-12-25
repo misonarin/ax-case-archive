@@ -112,9 +112,9 @@ const posts = [
 ];
 
 const categoryBadge: Record<string, string> = {
-  생각: "bg-teal-light text-teal-dark",
+  생각: "bg-brand-light text-brand-dark",
   일상: "bg-gray-100 text-gray-600",
-  에세이: "bg-teal-light text-teal-dark",
+  에세이: "bg-brand-light text-brand-dark",
   회고: "bg-gray-100 text-gray-600",
 };
 
@@ -123,8 +123,8 @@ export default function BlogPage() {
     <main className="bg-gray-50">
       <section className="border-b border-gray-200 bg-white">
         <div className="mx-auto max-w-6xl px-6 py-14">
-          <p className="text-sm font-semibold text-teal-dark">Blog</p>
-          <h1 className="mt-3 text-4xl font-bold tracking-tight text-gray-950">
+          <p className="text-sm font-semibold text-brand-dark">Blog</p>
+          <h1 className="mt-3 text-4xl font-bold tracking-tight text-ink">
             이현의 생각 노트
           </h1>
           <p className="mt-4 max-w-2xl text-sm leading-7 text-gray-600">
@@ -141,7 +141,7 @@ export default function BlogPage() {
             return (
               <article
                 key={post.slug}
-                className="flex flex-col rounded-lg border border-gray-200 bg-white p-5 transition hover:border-teal hover:shadow-sm"
+                className="flex flex-col rounded-lg border border-gray-200 bg-white p-5 transition hover:border-brand hover:shadow-sm"
               >
                 <div className="flex items-center gap-2">
                   <span className={`rounded-full px-2.5 py-0.5 text-xs font-semibold ${badge}`}>
@@ -150,13 +150,13 @@ export default function BlogPage() {
                   <span className="text-xs text-gray-400">{post.date}</span>
                   <span className="text-xs text-gray-400">· {post.readMin}분</span>
                 </div>
-                <h2 className="mt-3 text-sm font-bold leading-snug text-gray-950 line-clamp-2">
+                <h2 className="mt-3 text-sm font-bold leading-snug text-ink line-clamp-2">
                   {post.title}
                 </h2>
                 <p className="mt-2 text-xs leading-6 text-gray-500 line-clamp-3 flex-1">
                   {post.excerpt}
                 </p>
-                <span className="mt-4 text-xs font-semibold text-teal-dark">
+                <span className="mt-4 text-xs font-semibold text-brand-dark">
                   읽기 →
                 </span>
               </article>
@@ -164,8 +164,8 @@ export default function BlogPage() {
           })}
         </div>
 
-        <section className="mt-10 rounded-lg border border-teal/20 bg-white p-6">
-          <p className="text-sm font-semibold text-teal-dark">
+        <section className="mt-10 rounded-lg border border-brand/20 bg-white p-6">
+          <p className="text-sm font-semibold text-brand-dark">
             새 글이 올라오면 뉴스레터로 먼저 보내드립니다.
           </p>
           <p className="mt-3 text-sm leading-7 text-gray-600">
@@ -176,7 +176,7 @@ export default function BlogPage() {
             href="https://maily.so/yihyunai"
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-4 inline-flex rounded-lg bg-teal px-4 py-2 text-sm font-semibold text-white transition hover:bg-teal-dark"
+            className="mt-4 inline-flex rounded-lg bg-brand px-4 py-2 text-sm font-semibold text-white transition hover:bg-brand-dark"
           >
             뉴스레터 구독하기
           </a>

@@ -9,8 +9,8 @@ export default function AxCasesPage() {
     <main className="min-h-screen bg-gray-50">
       <section className="border-b border-gray-200 bg-white">
         <div className="mx-auto max-w-6xl px-6 py-12">
-          <p className="text-sm font-semibold text-teal-dark">AX Case Archive</p>
-          <h1 className="mt-2 text-3xl font-bold tracking-tight text-gray-950">
+          <p className="text-sm font-semibold text-brand-dark">AX Case Archive</p>
+          <h1 className="mt-2 text-3xl font-bold tracking-tight text-ink">
             AX 사례집
           </h1>
           <p className="mt-4 max-w-3xl text-sm leading-relaxed text-gray-600 sm:text-base">
@@ -39,7 +39,7 @@ function StatCard({ label, value }: { label: string; value: string }) {
   return (
     <div className="rounded-lg border border-gray-200 bg-white p-4">
       <p className="text-xs font-medium text-gray-500">{label}</p>
-      <p className="mt-1 text-xl font-semibold text-gray-950">{value}</p>
+      <p className="mt-1 text-xl font-semibold text-ink">{value}</p>
     </div>
   );
 }
