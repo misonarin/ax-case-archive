@@ -65,7 +65,7 @@ const faqs = [
 
 export default function ChallengePage() {
   return (
-    <main className="bg-gray-50">
+    <main>
       {/* 1. Hero */}
       <section className="bg-brand-light">
         <div className="mx-auto max-w-3xl px-6 py-20 text-center">

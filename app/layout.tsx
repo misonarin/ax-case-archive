@@ -16,7 +16,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="ko">
-      <body className="min-h-screen break-keep bg-gray-50 text-ink antialiased">
+      <body className="min-h-screen break-keep bg-brand-light text-ink antialiased">
         <SiteHeader />
         {children}
         {process.env.NODE_ENV === "development" && <Agentation endpoint="http://localhost:4747" />}

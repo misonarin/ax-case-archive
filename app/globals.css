@@ -16,5 +16,5 @@ html {
 }
 
 body {
-  @apply bg-gray-50 text-ink antialiased;
+  @apply bg-brand-light text-ink antialiased;
 }

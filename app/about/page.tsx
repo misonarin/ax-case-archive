@@ -41,9 +41,9 @@ const notFitItems = [
 
 export default function AboutPage() {
   return (
-    <main className="bg-gray-50">
+    <main>
       {/* Hero */}
-      <section className="border-b border-gray-200 bg-white">
+      <section className="border-b border-white/70">
         <div className="mx-auto max-w-4xl px-6 py-16 lg:py-24">
           <div className="flex flex-col items-center gap-10 lg:flex-row lg:items-start lg:gap-16">
             {/* Profile photo */}
