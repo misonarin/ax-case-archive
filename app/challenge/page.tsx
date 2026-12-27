@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import Image from "next/image";
+import Link from "next/link";
 
 // 0기 → 1기로 넘어갈 때 여기만 바꾸면 됩니다.
 const COHORT = "0기";
@@ -96,18 +98,47 @@ export default function ChallengePage() {
         </Section>
 
         {/* 3. 제 이야기 */}
-        <Section eyebrow="Story" title="저도 비전공자였어요">
-          <div className="space-y-4 rounded-xl bg-white p-6 leading-8 text-gray-700">
+        <Section eyebrow="Story" title="1년 전 저도, 막막했어요">
+          <div className="space-y-5 rounded-xl bg-white p-6 leading-8 text-gray-700 sm:p-8">
             <p>
-              저는 개발자가 아니라 5년차 기획자예요. &ldquo;내가 이걸 만들 수 있을까?&rdquo; 하는 마음으로
-              시작했는데, 가족에게 필요한 기출문제 앱을 바이브코딩으로 직접 만들었고, 그 앱으로 가족의 시험
-              합격을 도왔어요.
+              문과 출신 기획자라 코딩은 하나도 몰랐어요. 개발자에게 제일 많이 한 말이
+              &ldquo;이거&hellip; 언제까지 될까요?&rdquo;였어요. 솔직히 막막하고, 답답하고, 가끔은 무서웠어요 ㅠㅠ
             </p>
             <p>
-              나와 소중한 사람에게 필요한 걸 내 손으로 만들 수 있다는 걸 알게 된 순간, 저를 더 믿어주고
-              응원하게 되었어요. 그때 그 마음으로, 이제 막 시작하는 분들을 돕고 싶어요.
+              그러다 작은 불편함 하나를 AI와 함께 자동화해봤어요. 1~2일 걸리던 확인이 1~2시간으로 줄었고,
+              처음으로 &lsquo;나도 직접 만들 수 있겠다&rsquo;는 가능성을 봤어요. 그 뒤로 회사에서도 하나씩
+              만들었어요.
             </p>
-            <p className="text-sm text-gray-500">지금은 회사에서 AI로 업무 도구를 만드는 일을 하고 있어요.</p>
+            <ul className="space-y-2 rounded-lg bg-brand-light/60 p-4 text-sm leading-7">
+              <li>· 5,000만 원짜리 외주 홈페이지를 450만 원으로 (약 91% 절감)</li>
+              <li>· 1시간 걸리던 웹사이트 점검을 1분으로</li>
+            </ul>
+            <p>
+              그런데 진짜 시작은 따로 있었어요. 대학원 졸업 시험을 준비하는 남편을 위해 기출문제 앱을 만들었는데,
+              그 앱으로 공부한 남편이 합격했어요 🥰 회사에서는 느낄 수 없었던 카타르시스였어요.
+            </p>
+            <figure className="py-1">
+              <Image
+                src="/story-app-pass.png"
+                alt="합격 소식을 전한 Threads 글"
+                width={642}
+                height={871}
+                className="mx-auto w-full max-w-xs rounded-lg border border-gray-100"
+              />
+              <figcaption className="mt-2 text-center text-sm text-gray-500">
+                합격 소식을 듣고 올린 글 (2025년 12월 30일)
+              </figcaption>
+            </figure>
+            <p>
+              이 경험을 계기로 AX팀으로 이직했고, 지금은 회사 그룹웨어까지 직접 만들어 운영하고 있어요.
+            </p>
+            <p className="font-semibold text-ink">
+              내 손으로 만든 경험이 하나씩 쌓이면서, 저를 더 믿어주고 응원하게 되었어요. 그때 그 마음으로, 이제
+              막 시작하는 분들을 돕고 싶어요.
+            </p>
+            <Link href="/about" className="inline-block text-sm font-semibold text-brand-dark underline">
+              제 이야기 전체 읽어보기 →
+            </Link>
           </div>
         </Section>
 
