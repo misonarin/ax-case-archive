@@ -1,27 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 
-const tags = ["5년차 기획자", "바이브코딩 러버", "비전공자"];
-
-const stories = [
-  {
-    label: "1년 전",
-    title: "“언제까지 될까요?”만 묻던 기획자",
-    body: "코딩을 모르니 일정도 결과도 개발자의 말에 달려 있었어요. 기획서를 쓰고 나면 기다리는 수밖에 없었죠. 그 시간이 막막하고, 답답하고, 가끔은 무서웠어요.",
-  },
-  {
-    label: "전환점",
-    title: "AI로 만든 첫 자동화",
-    body: "IT 요청이 구글 폼으로 들어오면, 확인하려고 수시로 폼을 열어야 했어요. AI에게 물어가며 앱스크립트로 메일 알림을 만들었고, 1~2일 걸리던 확인이 1~2시간으로 줄었어요. 그때 처음으로 새로운 가능성을 봤어요.",
-    link: { label: "자세한 이야기는 뉴스레터에서", href: "https://maily.so/yihyunai/posts/3jrk30p8z51" },
-  },
-  {
-    label: "지금",
-    title: "가족을 위해 만든 기출문제 앱",
-    body: "가족에게 필요한 기출문제 앱을 직접 만들었고, 그 앱으로 가족의 시험 합격을 도왔어요. 내 손으로 만든 경험이 쌓이면서, 저를 더 믿어주고 응원하게 됐어요.",
-    note: "지금은 회사에서도 AI로 업무 도구를 만들고, 이제 막 시작하는 분들을 돕고 있어요.",
-  },
-];
+const tags = ["AX팀 5년차 기획자", "바이브코딩 러버", "비전공자"];
 
 const fitItems = [
   "바이브코딩을 해보고 싶은데 뭐부터 시작해야 할지 모르는 분",
@@ -65,10 +45,10 @@ export default function AboutPage() {
               <p className="mt-5 text-base leading-8 text-gray-600">
                 개발자에게 &ldquo;언제까지 될까요?&rdquo;만 묻던 비전공
                 기획자였어요. 바이브코딩으로 직접 만들기 시작했고, 그 경험이
-                쌓이면서 저를 믿게 됐어요.
+                쌓이면서 저를 더 믿어주고 응원하게 되었어요.
               </p>
               <p className="mt-3 text-xs text-gray-400">
-                경영전략컨설팅 → DX팀 → 5년차 기획자
+                경영전략컨설팅 → DX팀 → AX팀 5년차 기획자
               </p>
               <div className="mt-6 flex flex-wrap justify-center gap-2 lg:justify-start">
                 {tags.map((tag) => (
@@ -109,33 +89,190 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Stories */}
+      {/* Story */}
       <section className="mx-auto max-w-4xl px-6 py-14">
-        <div className="space-y-4">
-          {stories.map((s) => (
-            <div
-              key={s.label}
-              className="rounded-xl border border-gray-200 bg-white p-6 transition hover:border-brand/30"
-            >
-              <p className="text-sm font-bold text-brand-dark">{s.label}</p>
-              <h2 className="mt-2 text-xl font-bold text-ink">{s.title}</h2>
-              <p className="mt-3 text-sm leading-7 text-gray-600">{s.body}</p>
-              {"note" in s && s.note && (
-                <p className="mt-3 text-sm leading-7 text-gray-600">{s.note}</p>
-              )}
-              {"link" in s && s.link && (
-                <a
-                  href={s.link.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-3 inline-flex text-xs font-semibold text-brand-dark hover:underline"
-                >
-                  {s.link.label} →
-                </a>
-              )}
-            </div>
-          ))}
-        </div>
+        <article className="space-y-5 rounded-xl border border-gray-200 bg-white p-7 text-base leading-8 text-gray-700 lg:p-10">
+          <p className="text-sm font-semibold text-brand-dark">Story</p>
+          <p>
+            저는 경영학을 전공한 문과 출신 기획자예요. IT 회사에서 개발자들과
+            함께 일했지만, 코딩은 하나도 몰랐어요.
+          </p>
+          <p>그래서 회의 때마다 제가 제일 많이 한 말이 이거였어요.</p>
+          <p className="py-2 text-center text-2xl font-bold text-ink">
+            &ldquo;이거&hellip; 언제까지 될까요?&rdquo;
+          </p>
+          <p>
+            일정도 결과도 전부 개발자의 말에 달려 있었거든요. 기획서를 넘기고
+            나면 기다리는 것 말고는 할 수 있는 게 없었어요. 개발 용어를 모르니
+            이야기할 때마다 더 작아졌고요. 솔직히 막막하고, 답답하고, 가끔은
+            무서웠어요 ㅠㅠ
+          </p>
+
+          <h2 className="pt-6 text-xl font-bold text-ink">
+            그러다 작은 불편함 하나가 시작이 됐어요.
+          </h2>
+          <p>
+            팀에서 IT 요청을 구글 폼으로 받고 있었는데, 응답이 왔는지 보려면
+            수시로 폼을 열어봐야 했어요. 일에 집중하다가도 흐름이 계속 끊기는 게
+            정말 견디기 힘들었어요.
+          </p>
+          <p className="font-semibold text-ink">
+            &lsquo;AI 시대인데, 이걸 왜 손으로 확인하고 있어야 하지?&rsquo;
+          </p>
+          <p>
+            그래서 AI에게 물어보기 시작했어요. 코드 한 줄 쓸 줄 몰라서, AI가
+            알려준 코드가 안 돌아갈 때도 많았어요 ㅠㅠ 그럴 때마다 &ldquo;이
+            코드가 어떻게 작동하는지 설명해 줘&rdquo;라고 다시 물어보면서
+            하나씩 고쳐나갔어요.
+          </p>
+          <figure className="py-2">
+            <Image
+              src="/story-first-automation.png"
+              alt="구글 앱스크립트로 만든 메일 알림 코드"
+              width={731}
+              height={581}
+              className="w-full rounded-lg"
+            />
+            <figcaption className="mt-2 text-center text-xs text-gray-400">
+              그때 AI와 함께 만든 첫 메일 알림 코드 (구글 앱스크립트)
+            </figcaption>
+          </figure>
+          <p>
+            그리고 드디어, 메일 알림이 왔어요! 저뿐만 아니라 팀 모두가 겪던
+            불편이 사라졌고, 1~2일 걸리던 확인이 1~2시간으로 줄었어요. 그때
+            처음으로 봤어요. 기다리기만 하던 제가, 직접 만들 수도 있겠다는
+            가능성을요.
+          </p>
+
+          <h2 className="pt-6 text-xl font-bold text-ink">
+            회사에서도 하나씩 만들어봤어요.
+          </h2>
+          <p>
+            한 번 해보니까 자꾸 보이더라고요. &lsquo;이것도 내가 해볼 수 있지
+            않을까?&rsquo; 싶은 것들이요.
+          </p>
+
+          <h3 className="pt-2 text-lg font-bold text-ink">
+            5,000만 원짜리 외주를 450만 원으로
+          </h3>
+          <p>
+            새로 생긴 그룹사의 홈페이지를 만들어야 했는데, 외주로 맡기면 약
+            5,000만 원에 서버 사양 결정, VPN 신청까지 복잡한 절차가 필요했어요.
+            노코드 툴과 AI를 함께 쓰면 충분히 만들 수 있겠다 싶어서, 주말 동안
+            직접 시제품을 만들어 팀장님께 보여드렸어요. 결국 승인을 받았고,
+            기획자였던 제가 개발자 역할까지 맡아 끝까지 완성했어요. 비용은
+            450만 원, 약 91%를 줄였어요.
+          </p>
+          <p>
+            제일 뿌듯했던 건 따로 있어요. 개발을 모르는 담당자분들도 블로그처럼
+            직접 고칠 수 있게 만들었거든요. 예전의 저처럼 개발자를 기다리지
+            않아도 되게요.
+          </p>
+          <figure className="py-2">
+            <Image
+              src="/story-homepage-code.png"
+              alt="홈페이지 제작 때 AI와 작업한 코드"
+              width={1126}
+              height={842}
+              className="w-full rounded-lg border border-gray-100"
+            />
+            <figcaption className="mt-2 text-center text-xs text-gray-400">
+              그때 AI와 함께 작업한 홈페이지 코드 일부
+            </figcaption>
+          </figure>
+
+          <h3 className="pt-2 text-lg font-bold text-ink">
+            1시간 걸리던 점검을 1분으로
+          </h3>
+          <p>
+            반기마다 웹사이트 버튼을 하나하나 눌러보며 점검하는 일이 있었어요.
+            &lsquo;원래 그런 일&rsquo;이라고 넘길 수도 있었지만, Figma AI와
+            Supabase로 자동 점검 도구를 만들어봤어요. 처음 써보는 API랑 백엔드를
+            연결하느라 정말 많이 헤맸어요 ㅠㅠ 그래도 끝까지 만들었고, 결과를
+            바로 노션에 붙여넣는 버튼까지 넣어서 1시간 걸리던 일을 1분으로
+            줄였어요.
+          </p>
+          <figure className="py-2">
+            <Image
+              src="/story-site-checker.png"
+              alt="직접 만든 웹사이트 자동 진단 도구 화면"
+              width={1168}
+              height={381}
+              className="w-full rounded-lg border border-gray-100"
+            />
+            <figcaption className="mt-2 text-center text-xs text-gray-400">
+              그때 만든 웹사이트 자동 진단 도구
+            </figcaption>
+          </figure>
+
+          <p>
+            코딩 한 줄 못 쓰던 제가요. 그것만으로도 놀라운 변화였어요. 그런데
+            솔직히, 그건 &lsquo;해야 할 일&rsquo;이었어요. 회사에서 제가 맡은
+            역할이 그거였으니까요.
+          </p>
+
+          <h2 className="pt-6 text-xl font-bold text-ink">
+            그러다, 진짜 만들고 싶은 게 생겼어요.
+          </h2>
+          <p>
+            대학원 졸업 시험을 준비하는 남편을 위해 앱을 만들기로 했어요.
+            다행히 문제 은행 방식이라 엑셀 파일에 문제와 답이 정리되어 있었는데,
+            그게 제 첫 &lsquo;데이터베이스&rsquo;가 된 셈이었죠. Lovable로 화면을
+            만들고, Supabase로 데이터를 연결했어요.
+          </p>
+          <p>
+            학습 모드, 모의고사, 오답노트까지&hellip; 생각보다 꽤 그럴듯한
+            웹앱이 만들어졌어요! 원래는 엄청 두꺼운 벽돌책으로 공부해야
+            했는데, 버스에서도 틈틈이 제가 만든 앱으로 공부하는 걸 볼 때 가장
+            뿌듯했어요 ㅎㅎ
+          </p>
+          <figure className="py-2">
+            <Image
+              src="/story-app-thread.png"
+              alt="Threads에 올린 학습용 웹앱 제작 글"
+              width={647}
+              height={807}
+              className="mx-auto w-full max-w-sm rounded-lg border border-gray-100"
+            />
+            <figcaption className="mt-2 text-center text-xs text-gray-400">
+              그때 Threads에 올린 글 (2025년 12월)
+            </figcaption>
+          </figure>
+          <p>
+            제가 아는 기술이 가까운 사람에게 도움이 된다는 감각이 정말
+            좋았어요. 회사에서는 느낄 수 없었던 카타르시스였죠. 성과를 내려고
+            만든 게 아니라, 진심으로 돕고 싶어서 만든 거였으니까요.
+          </p>
+          <p>
+            그리고 대망의 합격자 발표일!! 제가 만든 앱으로 공부한 남편이
+            합격했어요 🥰 제 일처럼 정말 기뻤어요. 그때 감정이 아직도 생생해요.
+          </p>
+          <figure className="py-2">
+            <Image
+              src="/story-app-pass.png"
+              alt="합격 소식을 전한 Threads 글"
+              width={642}
+              height={871}
+              className="mx-auto w-full max-w-sm rounded-lg border border-gray-100"
+            />
+            <figcaption className="mt-2 text-center text-xs text-gray-400">
+              합격 소식을 듣고 올린 글 (2025년 12월 30일)
+            </figcaption>
+          </figure>
+          <p>
+            이 경험을 계기로 저는 AX팀으로 이직했어요. 지금은 회사 사람들이
+            쓰는 그룹웨어까지 직접 만들어 운영하고 있어요.
+          </p>
+          <p className="font-semibold text-ink">
+            내 손으로 만든 경험이 하나씩 쌓이면서, 저를 더 믿어주고 응원하게
+            되었어요.
+          </p>
+          <p>
+            1년 전의 저처럼 막막한 분이 있다면, 이제는 제가 옆에서 도와드리고
+            싶어요. 바이브코딩은 &lsquo;AI 딸깍&rsquo;이 아니라, 진짜 만들고
+            싶은 것에서 시작한다는 걸 함께 경험해봐요.
+          </p>
+        </article>
 
         {/* Fit cards */}
         <section className="mt-10 grid gap-4 lg:grid-cols-2">
