@@ -31,7 +31,7 @@ export default function HomePage() {
           className="mt-10 flex items-center justify-center gap-3 text-sm text-gray-500 transition hover:text-gray-900"
         >
           <span className="relative h-9 w-9 overflow-hidden rounded-full">
-            <Image src="/profile_2.png" alt="이현 프로필 사진" fill className="object-cover" />
+            <Image src="/profile.png" alt="이현 프로필 사진" fill className="object-cover" />
           </span>
           이현 | 바이브코딩하는 기획자
         </Link>

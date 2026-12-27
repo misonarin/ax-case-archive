@@ -23,8 +23,6 @@ const stories = [
     title: "가족을 위해 만든 기출문제 앱이 저를 바꿨어요.",
     body: "\"내가 이걸 만들 수 있을까?\" 하는 마음으로 시작한 바이브코딩. 가족에게 필요한 기출문제 앱을 직접 만들었고, 그 앱으로 가족의 시험 합격을 도왔어요. 나와 소중한 사람에게 필요한 걸 내 손으로 만들 수 있다는 걸 알게 된 순간, 저를 조금 더 믿게 됐어요.",
     note: "AI로 원하는 걸 만들어보는 경험이 쌓일수록, 나를 더 믿어주고 응원하게 돼요. 그때 그 마음으로, 이제 막 시작하는 바이브코더를 돕고 있어요. 지금은 회사에서도 AI로 업무 도구를 만드는 일을 하고 있어요.",
-    callout: "혹시 제 스토리에 관심이 생기셨다면, 아래 제 꿈과 관련된 영상을 한 번 시청해 주세요!",
-    video: "https://www.youtube.com/embed/HDFl-N5I1Vc",
   },
 ];
 
@@ -52,7 +50,7 @@ export default function AboutPage() {
             <div className="shrink-0">
               <div className="relative h-52 w-52 overflow-hidden rounded-full shadow-md lg:h-60 lg:w-60">
                 <Image
-                  src="/profile_2.png"
+                  src="/profile.png"
                   alt="프로필 사진"
                   fill
                   className="object-cover"
@@ -133,22 +131,6 @@ export default function AboutPage() {
                     <p className="mt-3 text-sm leading-7 text-gray-600">{s.body}</p>
                     {"note" in s && s.note && (
                       <p className="mt-3 text-sm leading-7 text-gray-600">{s.note as string}</p>
-                    )}
-                    {"callout" in s && s.callout && (
-                      <p className="mt-4 text-sm font-medium text-gray-800">{s.callout as string}</p>
-                    )}
-                    {"video" in s && s.video && (
-                      <div className="mt-4 overflow-hidden rounded-lg">
-                        <div className="relative aspect-video w-full">
-                          <iframe
-                            src={s.video as string}
-                            title={s.title}
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                            allowFullScreen
-                            className="absolute inset-0 h-full w-full"
-                          />
-                        </div>
-                      </div>
                     )}
                   </div>
                   {hasImage && (
