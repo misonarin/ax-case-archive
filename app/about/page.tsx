@@ -5,24 +5,21 @@ const tags = ["5년차 기획자", "바이브코딩 러버", "비전공자"];
 
 const stories = [
   {
-    num: "01",
-    title: "첫 커리어는 경영전략컨설팅이었습니다.",
-    body: "경영학과를 졸업하고 처음 발을 디딘 곳은 경영전략컨설팅펌이었습니다. 데이터를 분석하고 전략 보고서를 작성하는 등 문제해결능력과 논리력을 키울 수 있었던 시간이었어요.",
-    image: "/profile_3.jpg",
+    label: "1년 전",
+    title: "“언제까지 될까요?”만 묻던 기획자",
+    body: "코딩을 모르니 일정도 결과도 개발자의 말에 달려 있었어요. 기획서를 쓰고 나면 기다리는 수밖에 없었죠. 그 시간이 막막하고, 답답하고, 가끔은 무서웠어요.",
   },
   {
-    num: "02",
-    title: "DX팀으로의 이직, 우연한 계기로 대표님 눈에 들어 커리어구분없이 일하기 시작",
-    body: "제 인생에 가장 많은 챌린지를 받았던 순간이었습니다. 전략경영직무로 입사했지만 면접 때 '빠르게 성장하고 싶다'고 말한 것 때문에 대표님께 간택(?)당해 IT, 총무, 영업 등 모든 직무를 경험했어요.",
-    note: "그 덕분에 '오너십'이 성장했고 업무혁신 케이스를 여러개 만들 수 있었어요. 자세한 스토리는 뉴스레터에서 풀었습니다.",
-    link: { label: "뉴스레터 바로가기", href: "https://maily.so/yihyunai/posts/3jrk30p8z51" },
-    image: "/조수용.jpg",
+    label: "전환점",
+    title: "AI로 만든 첫 자동화",
+    body: "IT 요청이 구글 폼으로 들어오면, 확인하려고 수시로 폼을 열어야 했어요. AI에게 물어가며 앱스크립트로 메일 알림을 만들었고, 1~2일 걸리던 확인이 1~2시간으로 줄었어요. 그때 처음으로 새로운 가능성을 봤어요.",
+    link: { label: "자세한 이야기는 뉴스레터에서", href: "https://maily.so/yihyunai/posts/3jrk30p8z51" },
   },
   {
-    num: "03",
-    title: "가족을 위해 만든 기출문제 앱이 저를 바꿨어요.",
-    body: "\"내가 이걸 만들 수 있을까?\" 하는 마음으로 시작한 바이브코딩. 가족에게 필요한 기출문제 앱을 직접 만들었고, 그 앱으로 가족의 시험 합격을 도왔어요. 나와 소중한 사람에게 필요한 걸 내 손으로 만들 수 있다는 걸 알게 된 순간, 저를 조금 더 믿게 됐어요.",
-    note: "AI로 원하는 걸 만들어보는 경험이 쌓일수록, 나를 더 믿어주고 응원하게 돼요. 그때 그 마음으로, 이제 막 시작하는 바이브코더를 돕고 있어요. 지금은 회사에서도 AI로 업무 도구를 만드는 일을 하고 있어요.",
+    label: "지금",
+    title: "가족을 위해 만든 기출문제 앱",
+    body: "가족에게 필요한 기출문제 앱을 직접 만들었고, 그 앱으로 가족의 시험 합격을 도왔어요. 내 손으로 만든 경험이 쌓이면서, 저를 더 믿어주고 응원하게 됐어요.",
+    note: "지금은 회사에서도 AI로 업무 도구를 만들고, 이제 막 시작하는 분들을 돕고 있어요.",
   },
 ];
 
@@ -63,14 +60,15 @@ export default function AboutPage() {
             <div className="text-center lg:text-left">
               <p className="text-sm font-semibold text-brand-dark">About</p>
               <h1 className="mt-3 text-3xl font-bold tracking-tight text-ink lg:text-4xl">
-                비전공 기획자가
-                <br />
-                바이브코딩으로 나를 믿게 되기까지.
+                1년 전 저도, 막막했어요.
               </h1>
               <p className="mt-5 text-base leading-8 text-gray-600">
-                경영학과를 나온 5년차 기획자예요. 나와 소중한 사람에게
-                필요한 서비스를 바이브코딩으로 만들고, 이제 막 시작하는
-                분들이 첫 결과물을 만들도록 돕습니다.
+                개발자에게 &ldquo;언제까지 될까요?&rdquo;만 묻던 비전공
+                기획자였어요. 바이브코딩으로 직접 만들기 시작했고, 그 경험이
+                쌓이면서 저를 믿게 됐어요.
+              </p>
+              <p className="mt-3 text-xs text-gray-400">
+                경영전략컨설팅 → DX팀 → 5년차 기획자
               </p>
               <div className="mt-6 flex flex-wrap justify-center gap-2 lg:justify-start">
                 {tags.map((tag) => (
@@ -114,69 +112,30 @@ export default function AboutPage() {
       {/* Stories */}
       <section className="mx-auto max-w-4xl px-6 py-14">
         <div className="space-y-4">
-          {stories.map((s) => {
-            const hasImage = "image" in s && s.image;
-            const hasLink = "link" in s && s.link;
-            return (
-              <div
-                key={s.num}
-                className="rounded-xl border border-gray-200 bg-white transition hover:border-brand/30"
-              >
-                <div className="flex items-start gap-6 p-6">
-                  <span className="shrink-0 select-none text-4xl font-black leading-none text-brand/15">
-                    {s.num}
-                  </span>
-                  <div className="flex-1">
-                    <h2 className="text-xl font-bold text-ink">{s.title}</h2>
-                    <p className="mt-3 text-sm leading-7 text-gray-600">{s.body}</p>
-                    {"note" in s && s.note && (
-                      <p className="mt-3 text-sm leading-7 text-gray-600">{s.note as string}</p>
-                    )}
-                  </div>
-                  {hasImage && (
-                    <div className="ml-2 flex shrink-0 flex-col items-start gap-2">
-                      <Image
-                        src={(s as { image: string }).image}
-                        alt={s.title}
-                        width={0}
-                        height={0}
-                        sizes="300px"
-                        className="h-auto max-h-64 w-auto rounded-lg"
-                      />
-                      {hasLink && (
-                        <a
-                          href={(s.link as { label: string; href: string }).href}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="inline-flex items-center gap-1 text-xs font-semibold text-brand-dark hover:underline"
-                        >
-                          {(s.link as { label: string; href: string }).label} →
-                        </a>
-                      )}
-                    </div>
-                  )}
-                </div>
-              </div>
-            );
-          })}
+          {stories.map((s) => (
+            <div
+              key={s.label}
+              className="rounded-xl border border-gray-200 bg-white p-6 transition hover:border-brand/30"
+            >
+              <p className="text-sm font-bold text-brand-dark">{s.label}</p>
+              <h2 className="mt-2 text-xl font-bold text-ink">{s.title}</h2>
+              <p className="mt-3 text-sm leading-7 text-gray-600">{s.body}</p>
+              {"note" in s && s.note && (
+                <p className="mt-3 text-sm leading-7 text-gray-600">{s.note}</p>
+              )}
+              {"link" in s && s.link && (
+                <a
+                  href={s.link.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-3 inline-flex text-xs font-semibold text-brand-dark hover:underline"
+                >
+                  {s.link.label} →
+                </a>
+              )}
+            </div>
+          ))}
         </div>
-
-        {/* 문의하기 */}
-        <section className="mt-10 flex flex-col items-center gap-3 rounded-xl border border-brand/20 bg-white p-8 text-center">
-          <p className="text-sm font-semibold text-brand-dark">Contact</p>
-          <h2 className="text-xl font-bold text-ink">
-            협업이나 문의가 있으신가요?
-          </h2>
-          <p className="text-sm leading-7 text-gray-600">
-            강의, 컨설팅, 콘텐츠 협업 등 어떤 이야기든 편하게 연락 주세요.
-          </p>
-          <a
-            href="mailto:howtowisely@gmail.com"
-            className="mt-1 text-base font-semibold text-brand-dark underline underline-offset-4 transition hover:text-brand"
-          >
-            howtowisely@gmail.com
-          </a>
-        </section>
 
         {/* Fit cards */}
         <section className="mt-10 grid gap-4 lg:grid-cols-2">
@@ -202,6 +161,23 @@ export default function AboutPage() {
               이현의 바이브코딩 챌린지 0기 지원하기 →
             </Link>
           </div>
+        </section>
+
+        {/* 문의하기 */}
+        <section className="mt-10 flex flex-col items-center gap-3 rounded-xl border border-brand/20 bg-white p-8 text-center">
+          <p className="text-sm font-semibold text-brand-dark">Contact</p>
+          <h2 className="text-xl font-bold text-ink">
+            협업이나 문의가 있으신가요?
+          </h2>
+          <p className="text-sm leading-7 text-gray-600">
+            강의, 컨설팅, 콘텐츠 협업 등 어떤 이야기든 편하게 연락 주세요.
+          </p>
+          <a
+            href="mailto:howtowisely@gmail.com"
+            className="mt-1 text-base font-semibold text-brand-dark underline underline-offset-4 transition hover:text-brand"
+          >
+            howtowisely@gmail.com
+          </a>
         </section>
       </section>
     </main>
