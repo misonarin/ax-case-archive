@@ -12,13 +12,13 @@ export default function SiteHeader() {
   const pathname = usePathname();
 
   return (
-    <header className="sticky top-0 z-30 border-b border-white/70 bg-brand-light/90 backdrop-blur">
+    <header className="sticky top-0 z-30 border-b border-gray-200 bg-white/90 backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-6 py-4">
         <Link href="/" className="shrink-0 text-sm font-semibold tracking-wide text-ink">
           이현<span className="hidden sm:inline"> <span className="text-brand">|</span> 바이브코딩하는 기획자</span>
         </Link>
 
-        <nav className="flex items-center gap-1 rounded-lg border border-white/80 bg-white/50 p-1">
+        <nav className="flex items-center gap-1 rounded-lg border border-gray-200 bg-gray-50 p-1">
           {navItems.map((item) => {
             const active =
               pathname === item.href || pathname.startsWith(`${item.href}/`);
